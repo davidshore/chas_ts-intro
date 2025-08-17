@@ -86,25 +86,25 @@ Skapa en fil `tsconfig.json` i rotkatalogen (högst upp i projektet) med följan
 }
 ```
 
-Vad betyder de viktigaste inställningarna?
+**Vad betyder de viktigaste inställningarna?**
 
-target: "ES2020" – Vilken JS-version koden kompileras till. ES2020 funkar fint i modern Node.
+`target: "ES2020"` – Vilken JS-version koden kompileras till. ES2020 funkar fint i modern Node.
 
-module: "CommonJS" – Modulformatet för Node-körning med require/module.exports. (Enkelt för node dist/index.js.)
+`module: "CommonJS"` – Modulformatet för Node-körning med require/module.exports.
 
-rootDir: "src" – Var dina .ts-källfiler bor.
+`rootDir: "src"` – Var dina .ts-källfiler bor.
 
-outDir: "dist" – Var kompilerad JS hamnar.
+`outDir: "dist"` – Var kompilerad JS hamnar.
 
-strict: true – Slår på alla strikta typkontroller (rekommenderas).
+`strict: true` – Slår på alla strikta typkontroller (rekommenderas).
 
-esModuleInterop: true – Underlättar import av CommonJS-moduler med default-import.
+`esModuleInterop: true` – Underlättar import av CommonJS-moduler med default-import.
 
-forceConsistentCasingInFileNames: true – Säkerställer exakta filnamn i sökvägar av filer. (viktigt mellan olika OS).
+`forceConsistentCasingInFileNames: true` – Säkerställer exakta filnamn i sökvägar av filer. (viktigt mellan olika OS).
 
-skipLibCheck: true – Hoppar över typkontroll av externa .d.ts, snabbar upp byggen.
+`skipLibCheck: true` – Hoppar över typkontroll av externa .d.ts, snabbar upp byggen.
 
-include: ["src"] – Berättar vilka mappar kompilatorn ska titta i.
+`include: ["src"]` – Berättar vilka mappar kompilatorn ska titta i.
 
 ---
 
