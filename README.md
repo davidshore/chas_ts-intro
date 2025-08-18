@@ -140,7 +140,7 @@ function applyDiscount(subtotal, code) {
 
   if (code === "STUDENT") return Math.round(subtotal * 0.1);
 
-  if (code === "VIP") return Math.round(subtotal * 0.5);
+  if (code === "VIP") return 50;
 
   return 0;
 }
